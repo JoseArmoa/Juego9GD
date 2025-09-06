@@ -1,0 +1,64 @@
+[gd_scene load_steps=2 format=3 uid="uid://mybey0iblgaw"]
+
+[ext_resource type="Script" uid="uid://8ld7e5bdvwpp" path="res://Escenas/Juego.cs" id="1_opsjl"]
+
+[node name="Juego" type="Node"]
+script = ExtResource("1_opsjl")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer"]
+offset_right = 897.0
+offset_bottom = 1596.0
+size_flags_horizontal = 3
+color = Color(0.232068, 0.798803, 0.271648, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CanvasLayer"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 8.0
+offset_top = -175.0
+offset_right = 8.0
+offset_bottom = -144.0
+grow_horizontal = 2
+grow_vertical = 0
+size_flags_horizontal = 4
+
+[node name="BtnPedir" type="Button" parent="CanvasLayer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PEDIR"
+
+[node name="BtnPlantar" type="Button" parent="CanvasLayer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "PLANTAR"
+
+[node name="PanelManoJugador" type="PanelContainer" parent="CanvasLayer"]
+offset_left = 161.0
+offset_top = 1066.0
+offset_right = 752.0
+offset_bottom = 1354.0
+
+[node name="HBxManoJugador" type="HBoxContainer" parent="CanvasLayer/PanelManoJugador"]
+layout_mode = 2
+alignment = 1
+
+[node name="PanelRival" type="PanelContainer" parent="CanvasLayer"]
+offset_left = 147.0
+offset_top = 229.0
+offset_right = 785.0
+offset_bottom = 452.0
+
+[node name="HBxRival" type="HBoxContainer" parent="CanvasLayer/PanelRival"]
+visible = false
+layout_mode = 2
+alignment = 1
+
+[node name="LblEstado" type="Label" parent="CanvasLayer"]
+offset_left = 275.0
+offset_top = 551.0
+offset_right = 605.0
+offset_bottom = 597.0
